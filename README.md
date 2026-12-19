@@ -203,3 +203,12 @@ This project is developed for educational and portfolio demonstration purposes. 
 This project demonstrates the use of data preprocessing, exploratory data analysis, machine learning classification, model evaluation, interactive application development, and business intelligence visualisation to study credit card fraud detection and risk analytics.
 
 **Technologies:** Python | Pandas | NumPy | Scikit-learn | Streamlit | Power BI
+
+
+### Dashboard Preview
+
+![Credit Card Fraud Risk Analytics Dashboard](screenshots/fraud_dashboard.png)
+
+**Dashboard files:**
+- [Download Power BI Dashboard (.pbix)](powerbi/Credit_Card_Fraud_Risk_Analytics.pbix)
+- [View Dashboard PDF](powerbi/Credit_Card_Fraud_Risk_Analytics_Final.pdf)
